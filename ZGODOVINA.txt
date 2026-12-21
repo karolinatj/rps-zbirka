@@ -1,0 +1,7 @@
+Dejanska lokalna zgodovina priprave. Ni še javno objavljena.
+
+3f3e4e6 | Dodaj uvod v zbirko RPS | RPS priprava
+454ab5c | Dodaj raziskavo in predstavitev z viri | RPS priprava
+d0f670a | Uredi pregled oddaje in mesta za javne povezave | RPS priprava
+
+Ta izpis je nastal po tretjem commitu.
