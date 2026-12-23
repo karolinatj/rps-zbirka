@@ -1,29 +1,43 @@
 # Moja zbirka pri RPS
 
-**Karolina Tavčar Juren**
+**Karolina Tavčar Juren · 15. december 2026**
 
-Ta repozitorij je kazalo raziskave, predstavitve in kratkega razmisleka. Pri raziskavi sem izbrala Penpot, pri predstavitvi pa vprašanje, koliko o sebi sploh objaviti.
+## Kratek opis projekta
+
+Zbirka povezuje raziskavo Penpota, predstavitev o digitalnem sledu in osebno spletno stran. Dokumenti so pripravljeni za branje in urejanje, README pa je njihovo kazalo.
+
+## Kaj sem se naučila
+
+Razlikujem med Gitom, ki shranjuje različice, in GitHubom, kjer lahko delo delimo in pregledamo. Z Markdownom uredim naslove, povezave in tabele. Pri raziskavi Penpota sem povezala issues, veje, commite in pull requeste z različnimi koraki sodelovanja.
+
+## Nekaj zabavnega o meni
+
+Na svoji spletni strani imam skico delovne površine. Narisana je s HTML in CSS, zato njen gumb za risanje ne nariše ničesar.
 
 ## Kazalo za oddajo
 
-| Kaj želim pokazati | Datoteka oziroma cilj | Dostop |
-|---|---|---|
-| Svojo identiteto na GitHubu | Osebni profil | [Po ustvarjanju računa](POVEZAVE.md#github-profil) |
-| Kratko predstavitev in značke | Profilni README, dodatna sestavina | [Pripravljeno besedilo](profil_README.md) |
-| Urejeno zbirko in spremembe | Ta repozitorij in njegovi commiti | [Lokalni zapisi](ZGODOVINA.txt) · [Javna zgodovina po objavi](POVEZAVE.md#commiti) |
-| Raziskavo odprtokodnega orodja | Penpot: od skice do skupnega izdelka | [Preberi PDF](naloga/Penpot_raziskava.pdf) · [Odpri Word](naloga/Penpot_raziskava.docx) |
-| Predstavitev v Canvi | Moj digitalni sled | [PDF prosojnic](naloga/Moj_digitalni_sled.pdf) · [Urejevalni PPTX](naloga/Moj_digitalni_sled.pptx) · [Canva po uvozu](POVEZAVE.md#canva) |
-| Razmislek o deljenju | Delim izdelek, ne vsega o sebi | [PDF zapisa](naloga/Digitalni_sled_zapis.pdf) · [Word zapisa](naloga/Digitalni_sled_zapis.docx) |
-| Osebno stran, dodatno | Stran s povezavami do gradiv | [GitHub Pages po objavi](POVEZAVE.md#github-pages) |
+| Kaj želim pokazati | Povezava |
+|---|---|
+| Moj GitHub profil | [karolinatj](https://github.com/karolinatj) |
+| Profilni README in značke | [Profilni repozitorij](https://github.com/karolinatj/karolinatj) · [Besedilo](profil_README.md) |
+| Zbirka in opisne spremembe | [Repozitorij](https://github.com/karolinatj/rps-zbirka) · [Zgodovina](https://github.com/karolinatj/rps-zbirka/commits/main) |
+| Raziskava Penpota | [PDF](naloga/Penpot_raziskava.pdf) · [Word](naloga/Penpot_raziskava.docx) |
+| Moj prvi digitalni sled, 4 diapozitivi | [PDF](naloga/Moj_digitalni_sled.pdf) · [PPTX](naloga/Moj_digitalni_sled.pptx) · [Canva po uvozu](POVEZAVE.md#canva) |
+| Razmislek o deljenju | [PDF](naloga/Digitalni_sled_zapis.pdf) · [Word](naloga/Digitalni_sled_zapis.docx) |
+| Osebna spletna stran | [Odpri stran](https://karolinatj.github.io/) · [Vsa gradiva](https://karolinatj.github.io/rps/) |
 
 ## Kako brati zbirko
 
-Za hiter ogled so na voljo datoteke PDF. Če želim besedilo spremeniti, odprem Word, za prosojnice pa PPTX. Spletna stran je samostojen izdelek v mapi `site/` celotnega paketa, ne v tem repozitoriju.
+Za hiter ogled odprem PDF. Besedilo urejam v Wordu, prosojnice pa v PPTX ali po uvozu v Canvo. Izvorna spletna stran je v [ločenem repozitoriju](https://github.com/karolinatj/karolinatj.github.io).
 
 ### Zakaj ravno Penpot
 
-[Penpot](https://github.com/penpot/penpot) je primer odprtokodnega projekta, ki poveže načrtovanje videza s sodelovanjem pri kodi. Raziskava razloži tudi, zakaj prototip in delujoča aplikacija nista isto.
+[Penpot](https://github.com/penpot/penpot) poveže načrtovanje videza s sodelovanjem pri kodi. Raziskava razloži tudi, zakaj prototip in delujoča aplikacija nista isto.
 
-### Kratek opomnik
+## Posnetek profila
 
-Pred oddajo odprem vsako povezavo brez prijave. Trenutno so dokumenti pripravljeni lokalno, profil in javne objave pa še niso potrjeni. Prava spletna mesta se vpišejo v [seznam povezav](POVEZAVE.md).
+[Resničen posnetek javnega profila](posnetki/github-profil.png) je vključen tudi v predstavitev.
+
+## Pred oddajo
+
+PPTX in PDF sta na voljo, uvoz ter deljenje v Canvi pa še nista opravljena. Osebne podatke in besedilo naj pred oddajo preveri lastnica. Pregled povezav je v [POVEZAVE.md](POVEZAVE.md).

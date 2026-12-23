@@ -1,35 +1,29 @@
-# Povezave za objavo
+# Povezave do izdelkov
 
-Dokumenti v tej mapi so pripravljeni. Spodnji naslovi še niso nastavljeni. Namesto izmišljenih uporabniških imen so iz tabele namenoma povezani ti razdelki.
+Karolina Tavčar Juren · 15. december 2026
 
 ## GitHub profil
 
-Stanje: uporabniško ime še ni potrjeno.
-
-Po nastavitvi vnesi pravi naslov oblike `https://github.com/UPORABNISKO_IME` in z njim nadomesti povezavo iz glavne tabele README.
+[github.com/karolinatj](https://github.com/karolinatj)
 
 ## Repozitorij
 
-Predlagano ime: `rps-zbirka`. Uporabi dejansko ime, če bo drugačno. V javni repozitorij sodi vsebina mape `repo/`, ne celoten razvojni paket.
+[Moja zbirka pri RPS](https://github.com/karolinatj/rps-zbirka)
 
 ## Commiti
 
-Lokalno zgodovino pregledaš z `git log --oneline`. Datoteka ZGODOVINA.txt vsebuje preverjen seznam ob zaključku priprave, ne povezave na že objavljen GitHub.
-
-Po objavi uporabi pravi naslov oblike `https://github.com/UPORABNISKO_IME/REPOZITORIJ/commits/GLAVNA_VEJA`. Ime glavne veje preveri, ne predpostavi.
+[Zgodovina sprememb](https://github.com/karolinatj/rps-zbirka/commits/main)
 
 ## Canva
 
-Stanje: PPTX je pripravljen za uvoz, javni Canva dizajn ni ustvarjen.
+Predstavitev s štirimi diapozitivi je pripravljena za uvoz. Javni Canva dizajn še ni ustvarjen.
 
-Uvozi `Moj_digitalni_sled.pptx`, preveri šumnike in prelome, nato nastavi samo ogled. Povezavo odpri brez prijave in jo vnesi v glavno tabelo README. Predloge `CANVA_NACRT.md` so zunaj tega repozitorija, v mapi `presentation/`.
+Odpri [PDF](naloga/Moj_digitalni_sled.pdf) ali [PPTX](naloga/Moj_digitalni_sled.pptx). Za uvoz uporabi https://canva.arnes.si/. Nato preveri šumnike, postavitev, povezave in posnetek, nastavi samo ogled in javno povezavo dodaj v README.
 
 ## GitHub Pages
 
-Stanje: mapa `site/` je pripravljena za objavo, domena še ni nastavljena.
-
-Vsebino mape site objavi kot osebno GitHub Pages stran. Vključi tudi mapo `rps/gradiva/`, ker nanjo kažejo prenosi dokumentov. Ko objava deluje, vnesi dejanski naslov v glavno tabelo README in profilni README.
+[Osebna stran](https://karolinatj.github.io/) · [Vsa gradiva RPS](https://karolinatj.github.io/rps/)
 
 ## Profilni README in značke
 
-Datoteko `profil_README.md` kopiraj kot `README.md` v profilni repozitorij, katerega ime se ujema z dejanskim uporabniškim imenom. Besedilo naj prej pregleda lastnik računa. V profil dodaj povezavo do repozitorija in osebne strani šele, ko obstajata.
+[Profilni repozitorij](https://github.com/karolinatj/karolinatj) vsebuje predstavitev, naslovčke, emojije, značke in povezave. Značke opisujejo zapise v zbirki, ne ravni znanja.

@@ -1,7 +1,6 @@
-Dejanska lokalna zgodovina priprave. Ni še javno objavljena.
+Zgodovina sprememb zbirke:
+https://github.com/karolinatj/rps-zbirka/commits/main
 
-3f3e4e6 | Dodaj uvod v zbirko RPS | RPS priprava
-454ab5c | Dodaj raziskavo in predstavitev z viri | RPS priprava
-d0f670a | Uredi pregled oddaje in mesta za javne povezave | RPS priprava
-
-Ta izpis je nastal po tretjem commitu.
+Pripravljalni commiti ostanejo označeni z avtorjem RPS priprava.
+Objavne spremembe uporabljajo potrjeno identiteto računa karolinatj.
+Dejanski datumi commitov se ne spreminjajo za nazaj.
